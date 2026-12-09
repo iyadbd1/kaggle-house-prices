@@ -4,7 +4,10 @@ This document details my solution from start to finish
 
 ## Followed Steps
 
-0. Project Setup (using uv)
+0. Project Setup 
+    0.0 Git init
+    0.1 uv setup
+    0.2 kaggle cli auth and data download
 1. Understand the problem
 2. Read-only EDA
 3. Lock Cross-Validation Scheme
