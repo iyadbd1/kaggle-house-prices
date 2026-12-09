@@ -10,6 +10,9 @@ This document details my solution from start to finish
     0.2 kaggle cli auth and data download
 1. Understand the problem
 2. Read-only EDA
+    2.1 Missing Values
+    2.2 Duplicates
+    2.3 Inconsistent & Invalid Values
 3. Lock Cross-Validation Scheme
 4. Baseline
 5. Experiment
