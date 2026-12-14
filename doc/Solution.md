@@ -34,6 +34,8 @@ This document details my solution from start to finish
 
 5. Experiment
 
+    5.1. Defining custom cross validation and custom scorer (log-RMSE) functions
+
 6. Improve
 
 7. Ensemble
